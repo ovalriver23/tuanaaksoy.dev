@@ -90,7 +90,7 @@ function initHeartRate({ scene, toast, getScene }) {
     }
   });
   scene.onFrame(() => {
-    display.style.visibility = scene.bpm > 74 ? 'visible' : 'hidden';
+    display.hidden = scene.bpm <= 74;
     display.textContent = `${Math.round(scene.bpm)} bpm`;
   });
 }

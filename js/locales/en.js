@@ -25,7 +25,10 @@ export default {
     'An autonomous fire and rescue robot built by a team of eight. I worked on hardware and sensors: motor driver wiring, ultrasonic and IMU sensing, and the microphones.',
   'robot.link': 'Project page',
   'ecg.title': 'ECG digitization',
-  'ecg.summary': 'A project that brings ECG recordings into digital form.',
+  'ecg.summary':
+    'An image processing project that turns a paper ECG chart back into digital data. It removes the grid and traces the curve, with no machine-learned model.',
+  'ecg.result':
+    'On 84% of 300 synthetic test images, the height of the heartbeat peak stayed within clinical tolerance.',
   'ecg.link': 'See all projects',
   'education.title': 'Education',
   'education.university.name': 'Gebze Technical University',
@@ -55,7 +58,9 @@ export default {
     'An autonomous fire and rescue robot. I handled hardware and sensor integration.',
   'projects.robot.link': 'Project page',
   'projects.ecg.title': 'ECG digitization',
-  'projects.ecg.summary': 'A project that brings ECG recordings into digital form.',
+  'projects.ecg.status': 'Course project, team of 3',
+  'projects.ecg.summary':
+    'Turns the heart signal in images of paper ECG charts into digital data with classical image processing. It also has a web demo.',
   'projects.back': 'Back to home',
   'egg.lightsOff': 'Clap heard. Lights off.',
   'egg.lightsOn': 'Clap heard. Lights on.',

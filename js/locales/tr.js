@@ -25,7 +25,10 @@ export default {
     'Sekiz kişilik ekiple yaptığımız otonom yangın ve kurtarma robotu. Ben donanım ve sensör tarafındaydım: motor sürücü bağlantıları, ultrasonik ve IMU sensörleri, mikrofonlar.',
   'robot.link': 'Proje sayfası',
   'ecg.title': 'EKG dijitalleştirme',
-  'ecg.summary': 'EKG kayıtlarını dijital ortama taşıyan proje.',
+  'ecg.summary':
+    'Kâğıt EKG görüntüsündeki kalp sinyalini dijital veriye çeviren bir görüntü işleme projesi. Yapay zekâ modeli kullanmadan ızgarayı siliyor ve çizgiyi takip ediyor.',
+  'ecg.result':
+    '300 sentetik test görüntüsünün %84’ünde kalp atışının tepe yüksekliği klinik tolerans içinde kaldı.',
   'ecg.link': 'Tüm projeleri gör',
   'education.title': 'Eğitim',
   'education.university.name': 'Gebze Teknik Üniversitesi',
@@ -54,7 +57,9 @@ export default {
     'Otonom yangın ve kurtarma robotu. Donanım ve sensör entegrasyonunu üstlendim.',
   'projects.robot.link': 'Proje sayfası',
   'projects.ecg.title': 'EKG dijitalleştirme',
-  'projects.ecg.summary': 'EKG kayıtlarını dijital ortama taşıyan proje.',
+  'projects.ecg.status': 'Ders projesi, 3 kişilik ekip',
+  'projects.ecg.summary':
+    'Kâğıt EKG görüntülerindeki kalp sinyalini klasik görüntü işleme yöntemleriyle dijital veriye çeviriyor. Web demosu da var.',
   'projects.back': 'Ana sayfaya dön',
   'egg.lightsOff': 'Alkış duyuldu, ışık kapandı.',
   'egg.lightsOn': 'Alkış duyuldu, ışık açıldı.',

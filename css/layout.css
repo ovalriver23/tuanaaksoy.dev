@@ -114,7 +114,6 @@ nav button[aria-pressed='true'] {
   }
 }
 #bpm {
-  visibility: hidden;
   font-size: clamp(30px, 4vw, 44px);
   font-weight: 600;
   line-height: 1;

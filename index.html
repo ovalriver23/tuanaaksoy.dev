@@ -136,8 +136,16 @@
       <section id="ecg" class="side">
         <div class="pane">
           <h2 data-i18n="ecg.title">EKG dijitalleştirme</h2>
-          <p data-i18n="ecg.summary">EKG kayıtlarını dijital ortama taşıyan proje.</p>
-          <p id="bpm" aria-hidden="true">72 bpm</p>
+          <p data-i18n="ecg.summary">
+            Kâğıt EKG görüntüsündeki kalp sinyalini dijital veriye çeviren bir görüntü işleme
+            projesi. Yapay zekâ modeli kullanmadan ızgarayı siliyor ve çizgiyi takip ediyor.
+          </p>
+          <p data-i18n="ecg.result">
+            300 sentetik test görüntüsünün %84’ünde kalp atışının tepe yüksekliği klinik tolerans
+            içinde kaldı.
+          </p>
+          <p class="muted">Python, OpenCV, NumPy, SciPy</p>
+          <p id="bpm" aria-hidden="true" hidden>72 bpm</p>
           <div class="links">
             <a href="#tum-projeler" data-i18n="ecg.link">Tüm projeleri gör</a>
           </div>
@@ -169,7 +177,9 @@
         <div class="pane">
           <h2 data-i18n="contact.title">Bana ulaş</h2>
           <ul>
+            <li><a href="https://www.linkedin.com/in/tuana-melisa-aksoy-463b7b34a">LinkedIn</a></li>
             <li><a href="https://github.com/ovalriver23">GitHub</a></li>
+            <li><a href="mailto:aksoytuanamelisa@gmail.com">aksoytuanamelisa@gmail.com</a></li>
           </ul>
         </div>
       </section>
@@ -246,9 +256,16 @@
         </div>
       </article>
       <article>
-        <div><h2 data-i18n="projects.ecg.title">EKG dijitalleştirme</h2></div>
         <div>
-          <p data-i18n="projects.ecg.summary">EKG kayıtlarını dijital ortama taşıyan proje.</p>
+          <h2 data-i18n="projects.ecg.title">EKG dijitalleştirme</h2>
+          <p class="status" data-i18n="projects.ecg.status">Ders projesi, 3 kişilik ekip</p>
+        </div>
+        <div>
+          <p data-i18n="projects.ecg.summary">
+            Kâğıt EKG görüntülerindeki kalp sinyalini klasik görüntü işleme yöntemleriyle dijital
+            veriye çeviriyor. Web demosu da var.
+          </p>
+          <p class="muted">Python, OpenCV, NumPy, SciPy</p>
         </div>
       </article>
       <p class="back"><a href="#ana" data-i18n="projects.back">Ana sayfaya dön</a></p>
