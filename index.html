@@ -1,377 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-<meta charset="utf-8">
-<title>Tuana Melisa Aksoy</title>
-<meta name="description" content="Tuana Melisa Aksoy, bilgisayar mühendisliği öğrencisi ve full stack geliştirici. Projeler: EasyOrder, GTU Tennis, arama kurtarma robotu, EKG dijitalleştirme.">
-<link rel="canonical" href="https://tuanaaksoy.dev/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#2b0a14">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://tuanaaksoy.dev/">
-<meta property="og:title" content="Tuana Melisa Aksoy">
-<meta property="og:description" content="Computer engineering student and full stack developer">
-<meta property="og:image" content="https://tuanaaksoy.dev/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Familjen+Grotesk:wght@400;500;600&display=swap">
-<style>
-:root{color-scheme:dark;--bg:#2b0a14;--ink:#fff0e8;--soft:#eebfb6;--hot:#ff8a7a;--line:#7a2f3e}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-body{touch-action:manipulation;margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul{margin:0;padding:0}
-h1,h2{font-weight:500;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
-h3{font-weight:600;font-size:20px;line-height:1.25}
-p{max-width:52ch}
-a{color:var(--ink);text-decoration-color:var(--hot);text-decoration-thickness:2px;text-underline-offset:5px;display:inline-block;padding:10px 0}
-a:hover{color:var(--hot)}
-:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:3px}
-.soft{color:var(--soft)}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<style>
-#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;transition:opacity .5s}
-#gl.dim{opacity:.2}
-nav{position:fixed;z-index:9;inset:0 0 auto;height:60px;padding:0 max(4vw,16px);display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);background:var(--bg)}
-nav a{text-decoration:none;font-weight:500;font-size:16px;white-space:nowrap;padding:12px 0}
-nav a:first-child{margin-right:auto;font-weight:600}
-nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--hot);text-decoration-thickness:2px}
-nav button{font:600 15px "Familjen Grotesk",sans-serif;color:var(--ink);background:none;border:0;border-radius:7px;min-width:40px;height:42px;cursor:pointer}
-.dil{display:flex;flex:none;border:1px solid var(--line);border-radius:8px}
-nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-@media(max-width:760px){nav .w{display:none}}
-</style>
-<canvas id="gl" aria-hidden="true"></canvas>
-<nav>
-  <a href="#ana">Tuana</a>
-  <a class="w" href="#deneyim" data-en="Experience">Deneyim</a>
-  <a class="w" href="#egitim" data-en="Education">Eğitim</a>
-  <a href="#tum-projeler" id="nav-all" data-en="All Projects">Tüm Projeler</a>
-  <a href="#iletisim" data-en="Contact">İletişim</a>
-  <div class="dil" role="group" aria-label="Dil / Language"><button id="d-tr" lang="tr" aria-label="Türkçe">TR</button><button id="d-en" lang="en" aria-label="English">EN</button></div>
-</nav>
+  <head>
+    <meta charset="utf-8" />
+    <title>Tuana Melisa Aksoy</title>
+    <meta
+      name="description"
+      content="Tuana Melisa Aksoy, bilgisayar mühendisliği öğrencisi ve full stack geliştirici. Projeler: EasyOrder, GTU Tennis, arama kurtarma robotu, EKG dijitalleştirme."
+    />
+    <link rel="canonical" href="https://tuanaaksoy.dev/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#2b0a14" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tuanaaksoy.dev/" />
+    <meta property="og:title" content="Tuana Melisa Aksoy" />
+    <meta
+      property="og:description"
+      content="Computer engineering student and full stack developer"
+    />
+    <meta property="og:image" content="https://tuanaaksoy.dev/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Familjen+Grotesk:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/effects.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <nav>
+      <a href="#ana">Tuana</a>
+      <a class="wide-only" href="#deneyim" data-i18n="nav.experience">Deneyim</a>
+      <a class="wide-only" href="#egitim" data-i18n="nav.education">Eğitim</a>
+      <a href="#tum-projeler" id="nav-all" data-i18n="nav.projects">Tüm Projeler</a>
+      <a href="#iletisim" data-i18n="nav.contact">İletişim</a>
+      <div class="language-switch" role="group" aria-label="Dil / Language">
+        <button data-lang="tr" lang="tr" aria-label="Türkçe">TR</button
+        ><button data-lang="en" lang="en" aria-label="English">EN</button>
+      </div>
+    </nav>
 
-<style>
-#home section{min-height:155svh;scroll-margin-top:0}
-#home section:last-child{min-height:100svh}
-.pane{position:relative;z-index:2;min-height:100svh;padding:76px max(4vw,16px) clamp(20px,4vh,40px);display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
-.pane .links{display:flex;flex-wrap:wrap;gap:0 24px}
-.job{display:grid;gap:2px;padding-top:12px;border-top:1px solid var(--line)}
-@media(max-aspect-ratio:21/20){.pane{font-size:16px}#deneyim .pane{padding-top:38svh;gap:9px}#egitim .pane{padding-top:36svh}}
-@media(min-aspect-ratio:21/20){
-  .side .pane{justify-content:center;width:46%;gap:18px;padding-right:0}
-  #ana .pane{flex-direction:row;align-items:end;justify-content:space-between;gap:40px;padding-top:0}
-  #ana h1{font-size:clamp(26px,3vw,40px)}
-}
-</style>
-<main id="home">
-  <section id="ana"><div class="pane">
-    <h1><span id="nm" class="vh">Tuana Melisa Aksoy</span> <span data-en="Computer engineering student">Bilgisayar mühendisliği öğrencisi</span></h1>
-    <p data-en="I study at Gebze Technical University and work as a part-time full stack developer at Antsis Electronics.">Gebze Teknik Üniversitesi’nde okuyorum, Antsis Electronics’te yarı zamanlı full stack geliştirici olarak çalışıyorum.</p>
-  </div></section>
+    <main id="home">
+      <section id="ana">
+        <div class="pane">
+          <h1>
+            <span id="name" class="visually-hidden">Tuana Melisa Aksoy</span>
+            <span data-i18n="hero.title">Bilgisayar mühendisliği öğrencisi</span>
+          </h1>
+          <p data-i18n="hero.intro">
+            Gebze Teknik Üniversitesi’nde okuyorum, Antsis Electronics’te yarı zamanlı full stack
+            geliştirici olarak çalışıyorum.
+          </p>
+        </div>
+      </section>
 
-  <section id="deneyim" class="side"><div class="pane">
-    <h2 data-en="Experience">Deneyim</h2>
-    <div class="job"><h3 data-en="Full stack developer, part-time">Full stack geliştirici, yarı zamanlı</h3>
-      <p class="soft" data-en="Antsis Electronics, Kocaeli. August 2026 to present">Antsis Electronics, Kocaeli. Ağustos 2026’dan beri</p></div>
-    <div class="job"><h3 data-en="Software development intern">Yazılım geliştirme stajyeri</h3>
-      <p class="soft" data-en="Halkbank, Istanbul. June to July 2026">Halkbank, İstanbul. Haziran – Temmuz 2026</p>
-      <p data-en="I learned software architecture patterns, the basics of Swift and .NET, and Android security.">Yazılım mimarisi kalıplarını, Swift ve .NET temellerini ve Android güvenliğini öğrendim.</p></div>
-  </div></section>
+      <section id="deneyim" class="side">
+        <div class="pane">
+          <h2 data-i18n="experience.title">Deneyim</h2>
+          <div class="entry">
+            <h3 data-i18n="experience.antsis.role">Full stack geliştirici, yarı zamanlı</h3>
+            <p class="muted" data-i18n="experience.antsis.period">
+              Antsis Electronics, Kocaeli. Ağustos 2026’dan beri
+            </p>
+          </div>
+          <div class="entry">
+            <h3 data-i18n="experience.halkbank.role">Yazılım geliştirme stajyeri</h3>
+            <p class="muted" data-i18n="experience.halkbank.period">
+              Halkbank, İstanbul. Haziran – Temmuz 2026
+            </p>
+            <p data-i18n="experience.halkbank.summary">
+              Yazılım mimarisi kalıplarını, Swift ve .NET temellerini ve Android güvenliğini
+              öğrendim.
+            </p>
+          </div>
+        </div>
+      </section>
 
-  <section id="easyorder" class="side"><div class="pane">
-    <h2>EasyOrder</h2>
-    <p data-en="Restaurant guests scan the QR code on their table, see the menu and order right there. Owners manage menus and follow live orders from a dashboard.">Restoran müşterisi masadaki QR kodu okutuyor, menüyü görüyor ve oturduğu yerden sipariş veriyor. İşletme de menüyü ve canlı siparişleri panelden yönetiyor.</p>
-    <p data-en="I lead the team as Scrum Master and project manager.">Ekibi Scrum Master ve proje yöneticisi olarak yönetiyorum.</p>
-    <p class="soft">Next.js, TypeScript, PostgreSQL, Java</p>
-  </div></section>
+      <section id="easyorder" class="side">
+        <div class="pane">
+          <h2>EasyOrder</h2>
+          <p data-i18n="easyorder.summary">
+            Restoran müşterisi masadaki QR kodu okutuyor, menüyü görüyor ve oturduğu yerden sipariş
+            veriyor. İşletme de menüyü ve canlı siparişleri panelden yönetiyor.
+          </p>
+          <p data-i18n="easyorder.role">
+            Ekibi Scrum Master ve proje yöneticisi olarak yönetiyorum.
+          </p>
+          <p class="muted">Next.js, TypeScript, PostgreSQL, Java</p>
+        </div>
+      </section>
 
-  <section id="tenis" class="side"><div class="pane">
-    <h2>GTU Tennis</h2>
-    <p data-en="I got tired of booking the campus court over WhatsApp, so I built this on my own. 600 people use it now.">Kampüsteki kortu WhatsApp’tan ayırtmaktan yorulunca bunu tek başıma yaptım. Şu an 600 kişi kullanıyor.</p>
-    <p data-en="I am now building the same system for the football pitch and the pool.">Şimdi aynı sistemi halı saha ve havuz için de geliştiriyorum.</p>
-    <p class="soft">Next.js, TypeScript, Tailwind CSS, Supabase</p>
-    <div class="links"><a href="https://www.gtutennis.com.tr">gtutennis.com.tr</a><a href="https://github.com/ovalriver23/Court_reservation_GTU_Tenis_Toplulugu" data-en="Code on GitHub">GitHub’daki kod</a></div>
-  </div></section>
+      <section id="tenis" class="side">
+        <div class="pane">
+          <h2>GTU Tennis</h2>
+          <p data-i18n="tennis.summary">
+            Kampüsteki kortu WhatsApp’tan ayırtmaktan yorulunca bunu tek başıma yaptım. Şu an 600
+            kişi kullanıyor.
+          </p>
+          <p data-i18n="tennis.next">
+            Şimdi aynı sistemi halı saha ve havuz için de geliştiriyorum.
+          </p>
+          <p class="muted">Next.js, TypeScript, Tailwind CSS, Supabase</p>
+          <div class="links">
+            <a href="https://www.gtutennis.com.tr">gtutennis.com.tr</a
+            ><a
+              href="https://github.com/ovalriver23/Court_reservation_GTU_Tenis_Toplulugu"
+              data-i18n="tennis.code"
+              >GitHub’daki kod</a
+            >
+          </div>
+        </div>
+      </section>
 
-  <section id="robot" class="side"><div class="pane">
-    <h2 data-en="Search and rescue robot">Arama kurtarma robotu</h2>
-    <p data-en="An autonomous fire and rescue robot built by a team of eight. I worked on hardware and sensors: motor driver wiring, ultrasonic and IMU sensing, and the microphones.">Sekiz kişilik ekiple yaptığımız otonom yangın ve kurtarma robotu. Ben donanım ve sensör tarafındaydım: motor sürücü bağlantıları, ultrasonik ve IMU sensörleri, mikrofonlar.</p>
-    <p class="soft">Raspberry Pi 5, Unity</p>
-    <div class="links"><a href="https://nziyak.github.io/GTU-CSE396-25.26-Group7/index.html" data-en="Project page">Proje sayfası</a></div>
-  </div></section>
+      <section id="robot" class="side">
+        <div class="pane">
+          <h2 data-i18n="robot.title">Arama kurtarma robotu</h2>
+          <p data-i18n="robot.summary">
+            Sekiz kişilik ekiple yaptığımız otonom yangın ve kurtarma robotu. Ben donanım ve sensör
+            tarafındaydım: motor sürücü bağlantıları, ultrasonik ve IMU sensörleri, mikrofonlar.
+          </p>
+          <p class="muted">Raspberry Pi 5, Unity</p>
+          <div class="links">
+            <a
+              href="https://nziyak.github.io/GTU-CSE396-25.26-Group7/index.html"
+              data-i18n="robot.link"
+              >Proje sayfası</a
+            >
+          </div>
+        </div>
+      </section>
 
-  <section id="ecg" class="side"><div class="pane">
-    <h2 data-en="ECG digitization">EKG dijitalleştirme</h2>
-    <p data-en="A project that brings ECG recordings into digital form.">EKG kayıtlarını dijital ortama taşıyan proje.</p>
-    <p id="bpm" aria-hidden="true">72 bpm</p>
-    <div class="links"><a href="#tum-projeler" data-en="See all projects">Tüm projeleri gör</a></div>
-  </div></section>
+      <section id="ecg" class="side">
+        <div class="pane">
+          <h2 data-i18n="ecg.title">EKG dijitalleştirme</h2>
+          <p data-i18n="ecg.summary">EKG kayıtlarını dijital ortama taşıyan proje.</p>
+          <p id="bpm" aria-hidden="true">72 bpm</p>
+          <div class="links">
+            <a href="#tum-projeler" data-i18n="ecg.link">Tüm projeleri gör</a>
+          </div>
+        </div>
+      </section>
 
-  <section id="egitim" class="side"><div class="pane">
-    <h2 data-en="Education">Eğitim</h2>
-    <div class="job"><h3 data-en="Gebze Technical University">Gebze Teknik Üniversitesi</h3>
-      <p data-en="B.Sc. in Computer Engineering, taught in English">Bilgisayar Mühendisliği lisans, %100 İngilizce</p><p class="soft">2023 – 2027</p></div>
-    <div class="job"><h3 data-en="Gymnasium No. 95">95 No’lu Gimnazyum</h3>
-      <p data-en="High school, Bishkek, Kyrgyzstan">Lise, Bişkek, Kırgızistan</p><p class="soft">2021 – 2023</p></div>
-    <div class="job"><p data-en="Fluent in Turkish, Russian and English">Akıcı diller: Türkçe, Rusça, İngilizce</p></div>
-  </div></section>
+      <section id="egitim" class="side">
+        <div class="pane">
+          <h2 data-i18n="education.title">Eğitim</h2>
+          <div class="entry">
+            <h3 data-i18n="education.university.name">Gebze Teknik Üniversitesi</h3>
+            <p data-i18n="education.university.degree">
+              Bilgisayar Mühendisliği lisans, %100 İngilizce
+            </p>
+            <p class="muted">2023 – 2027</p>
+          </div>
+          <div class="entry">
+            <h3 data-i18n="education.school.name">95 No’lu Gimnazyum</h3>
+            <p data-i18n="education.school.place">Lise, Bişkek, Kırgızistan</p>
+            <p class="muted">2021 – 2023</p>
+          </div>
+          <div class="entry">
+            <p data-i18n="education.languages">Akıcı diller: Türkçe, Rusça, İngilizce</p>
+          </div>
+        </div>
+      </section>
 
-  <style>
-  #iletisim ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px clamp(24px,5vw,72px);border-top:1px solid var(--line);padding-top:10px}
-  #iletisim li{font-size:clamp(20px,2.4vw,28px)}
-  #iletisim li span{display:inline-block;padding:10px 0;color:var(--soft)}
-  </style>
-  <section id="iletisim"><div class="pane">
-    <h2 data-en="Get in touch">Bana ulaş</h2>
-    <ul>
-      <li><a href="https://github.com/ovalriver23">GitHub</a></li>
-    </ul>
-  </div></section>
-</main>
+      <section id="iletisim">
+        <div class="pane">
+          <h2 data-i18n="contact.title">Bana ulaş</h2>
+          <ul>
+            <li><a href="https://github.com/ovalriver23">GitHub</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
 
-<style>
-#all{position:relative;z-index:2;padding:clamp(96px,14vh,140px) max(4vw,16px) 64px;max-width:1240px;margin:auto;min-height:100svh}
-#all article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
-#all h1{margin-bottom:36px}
-#all h2{font-size:clamp(26px,3vw,36px)}
-#all article>div{display:grid;gap:8px;align-content:start}
-#all .st{color:var(--hot);font-weight:500}
-@media(max-width:640px){#all article{grid-template-columns:minmax(0,1fr)}}
-</style>
-<main id="all" hidden>
-  <h1 data-en="All Projects">Tüm Projeler</h1>
-  <article><div><h2>EasyOrder</h2><p class="st" data-en="In progress">Devam ediyor</p></div>
-    <div><p data-en="QR ordering for restaurants, with a live order dashboard for owners. I lead the team.">Restoranlar için QR ile sipariş sistemi ve işletmeye canlı sipariş paneli. Ekibi ben yönetiyorum.</p><p class="soft">Next.js, TypeScript, PostgreSQL, Java</p></div></article>
-  <article><div><h2>GTU Tennis</h2><p class="st" data-en="Live, 600 users">Yayında, 600 kullanıcı</p></div>
-    <div><p data-en="Court reservations for the university, with real-time slots and an admin panel. Built solo.">Üniversitenin tenis kortu için anlık güncellenen rezervasyon takvimi ve yönetim paneli. Tek başıma geliştirdim.</p><p class="soft">Next.js, TypeScript, Tailwind CSS, Supabase</p><p><a href="https://www.gtutennis.com.tr">gtutennis.com.tr</a></p></div></article>
-  <article><div><h2 data-en="Football pitch and pool booking">Halı saha ve havuz rezervasyonu</h2><p class="st" data-en="In progress">Devam ediyor</p></div>
-    <div><p data-en="The tennis reservation system, extended to the football pitch and the pool.">Tenis rezervasyon sisteminin halı saha ve havuz için geliştirilen hâli.</p></div></article>
-  <article><div><h2 data-en="Internship tracking system">Staj takip sistemi</h2><p class="st" data-en="Graduation project, in progress">Bitirme projesi, devam ediyor</p></div>
-    <div><p data-en="My graduation project: a system for tracking student internships.">Bitirme projem: öğrenci stajlarının takip edildiği bir sistem.</p></div></article>
-  <article><div><h2 data-en="Search and rescue robot">Arama kurtarma robotu</h2><p class="st" data-en="Course project, team of 8">Ders projesi, 8 kişilik ekip</p></div>
-    <div><p data-en="An autonomous fire and rescue robot. I handled hardware and sensor integration.">Otonom yangın ve kurtarma robotu. Donanım ve sensör entegrasyonunu üstlendim.</p><p class="soft">Raspberry Pi 5, Unity</p><p><a href="https://nziyak.github.io/GTU-CSE396-25.26-Group7/index.html" data-en="Project page">Proje sayfası</a></p></div></article>
-  <article><div><h2 data-en="ECG digitization">EKG dijitalleştirme</h2></div>
-    <div><p data-en="A project that brings ECG recordings into digital form.">EKG kayıtlarını dijital ortama taşıyan proje.</p></div></article>
-  <p style="border-top:1px solid var(--line);padding-top:14px;max-width:none"><a href="#ana" data-en="Back to home">Ana sayfaya dön</a></p>
-</main>
+    <main id="all" hidden>
+      <h1 data-i18n="projects.title">Tüm Projeler</h1>
+      <article>
+        <div>
+          <h2>EasyOrder</h2>
+          <p class="status" data-i18n="projects.easyorder.status">Devam ediyor</p>
+        </div>
+        <div>
+          <p data-i18n="projects.easyorder.summary">
+            Restoranlar için QR ile sipariş sistemi ve işletmeye canlı sipariş paneli. Ekibi ben
+            yönetiyorum.
+          </p>
+          <p class="muted">Next.js, TypeScript, PostgreSQL, Java</p>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h2>GTU Tennis</h2>
+          <p class="status" data-i18n="projects.tennis.status">Yayında, 600 kullanıcı</p>
+        </div>
+        <div>
+          <p data-i18n="projects.tennis.summary">
+            Üniversitenin tenis kortu için anlık güncellenen rezervasyon takvimi ve yönetim paneli.
+            Tek başıma geliştirdim.
+          </p>
+          <p class="muted">Next.js, TypeScript, Tailwind CSS, Supabase</p>
+          <p><a href="https://www.gtutennis.com.tr">gtutennis.com.tr</a></p>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h2 data-i18n="projects.sports.title">Halı saha ve havuz rezervasyonu</h2>
+          <p class="status" data-i18n="projects.sports.status">Devam ediyor</p>
+        </div>
+        <div>
+          <p data-i18n="projects.sports.summary">
+            Tenis rezervasyon sisteminin halı saha ve havuz için geliştirilen hâli.
+          </p>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h2 data-i18n="projects.internship.title">Staj takip sistemi</h2>
+          <p class="status" data-i18n="projects.internship.status">Bitirme projesi, devam ediyor</p>
+        </div>
+        <div>
+          <p data-i18n="projects.internship.summary">
+            Bitirme projem: öğrenci stajlarının takip edildiği bir sistem.
+          </p>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h2 data-i18n="projects.robot.title">Arama kurtarma robotu</h2>
+          <p class="status" data-i18n="projects.robot.status">Ders projesi, 8 kişilik ekip</p>
+        </div>
+        <div>
+          <p data-i18n="projects.robot.summary">
+            Otonom yangın ve kurtarma robotu. Donanım ve sensör entegrasyonunu üstlendim.
+          </p>
+          <p class="muted">Raspberry Pi 5, Unity</p>
+          <p>
+            <a
+              href="https://nziyak.github.io/GTU-CSE396-25.26-Group7/index.html"
+              data-i18n="projects.robot.link"
+              >Proje sayfası</a
+            >
+          </p>
+        </div>
+      </article>
+      <article>
+        <div><h2 data-i18n="projects.ecg.title">EKG dijitalleştirme</h2></div>
+        <div>
+          <p data-i18n="projects.ecg.summary">EKG kayıtlarını dijital ortama taşıyan proje.</p>
+        </div>
+      </article>
+      <p class="back"><a href="#ana" data-i18n="projects.back">Ana sayfaya dön</a></p>
+    </main>
 
-<style>
-#isik{position:fixed;inset:0;z-index:8;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(circle 190px at var(--x,50%) var(--y,50%),transparent 25%,rgba(8,2,4,.965))}
-#isik.kapali{opacity:1}
-#not{position:fixed;z-index:10;left:50%;bottom:24px;transform:translate(-50%,20px);max-width:calc(100vw - 32px);width:max-content;padding:12px 18px;border-radius:10px;background:var(--ink);color:#1d070d;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
-#not.ac{opacity:1;transform:translate(-50%,0)}
-#bpm{visibility:hidden;font-size:clamp(30px,4vw,44px);font-weight:600;line-height:1;color:var(--hot);font-variant-numeric:tabular-nums}
-</style>
-<div id="isik"></div><div id="not" role="status"></div>
-<script>
-{
-const $=i=>document.getElementById(i),R=Math.random,PI=Math.PI,cv=$('gl');
-const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const secs=[...document.querySelectorAll('#home section')];
-let list=false,mx=innerWidth*.5,my=innerHeight*.5,click={x:0,y:0,t:-1e9};
-const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
-
-/* Sahne sırası bölümlerle aynı: isim, </>, QR, kort, robot, EKG, kep, dalga */
-const NAME={wide:['TUANA','MELISA AKSOY'],tall:['TUANA','MELISA','AKSOY']};
-const gl=cv.getContext('webgl',{antialias:false}),N=innerWidth<700?22000:46000;
-if(!gl)$('nm').className='';
-const hex=h=>[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);
-const pal=[ // zemin, açık nokta, renkli nokta
- ['#2b0a14','#ffe3d3','#ff7a68'], // açılış: bordo
- ['#0d1f42','#e3ebff','#7da6ff'], // deneyim: gece mavisi
- ['#4a1d08','#fff0da','#ffa04f'], // EasyOrder: yanık turuncu
- ['#06332c','#f4ffd9','#c3e84a'], // tenis: kort yeşili, top sarısı
- ['#35290a','#fff5cf','#ffcb3d'], // robot: hardal
- ['#4a0614','#ffe9e0','#ff4a5c'], // EKG: kan kırmızısı
- ['#231648','#ece6ff','#ab97ff'], // eğitim: çivit
- ['#2b0a14','#ffe3d3','#ff7a68']  // iletişim: yine bordo
-].map(p=>p.map(hex));
-let prog,U={},buf=[],asp=1,pair=-1,C=[0,0],K=.6;
-const g=()=>(R()+R()+R()-1.5)*.8,pick=a=>a[R()*a.length|0],sgn=()=>R()<.5?-1:1;
-const ecg=x=>{const p=((x%1)+1)%1,b=(c,w,a)=>a*Math.exp(-(((p-c)/w)**2));return b(.22,.035,.13)+b(.37,.011,-.16)+b(.4,.013,1)+b(.43,.012,-.3)+b(.64,.05,.25)};
-
-function text(rs,cx,cy,hw,hh,stretch){ // her satır aynı genişliğe yayılır
-  const c=document.createElement('canvas'),x=c.getContext('2d',{willReadFrequently:true}),F='800 160px Anybody, Impact, sans-serif',P=[];
-  const L=rs.map(t=>{x.font=F;const w=Math.ceil(x.measureText(t).width)+10;c.width=w;c.height=220;x.font=F;x.textAlign='center';x.textBaseline='middle';x.fillText(t,w/2,110);
-    const D=x.getImageData(0,0,w,220).data,q=[];let a=1e9,b=0,l=1e9,r=0;
-    for(let y=0;y<220;y+=2)for(let i=0;i<w;i+=2)if(D[(y*w+i)*4+3]>120){q.push([i,y]);a=Math.min(a,y);b=Math.max(b,y);l=Math.min(l,i);r=Math.max(r,i)}
-    return{q,a,b,l,r,h:(b-a)*2*hw/(r-l)}});
-  const gap=.07,tot=L.reduce((s,l)=>s+l.h,0),avail=2*hh-gap*(L.length-1),ky=Math.min(stretch,avail/tot),kx=Math.min(1,ky);
-  let top=cy+(tot*ky+gap*(L.length-1))/2;
-  let sum=0;L.forEach(l=>{const h=l.h*ky,W=2*hw*kx,u=W/(l.r-l.l),v=h/(l.b-l.a),y0=top;sum+=l.q.length*u*v;P.push([sum,()=>{const p=pick(l.q);return[cx+(p[0]-l.l+(R()-.5)*2.6)*u-W/2,y0-(p[1]-l.a+(R()-.5)*2.6)*v,g()*.05,.85]}]);top-=h+gap});
-  return()=>{const q=R()*sum;return P.find(p=>p[0]>=q)[1]()};
-}
-const seg=(a,b,j=.006)=>{const t=R();return[a[0]+(b[0]-a[0])*t+g()*j,a[1]+(b[1]-a[1])*t+g()*j,a[2]+(b[2]-a[2])*t+g()*j]};
-function box(x,y,z,a,b,c,fill){ // merkez ve yarı boyutlar
-  if(R()<fill){const f=R()*3|0,v=[(R()*2-1),(R()*2-1),(R()*2-1)];v[f]=sgn();return[x+v[0]*a,y+v[1]*b,z+v[2]*c,.3]}
-  const e=[a,b,c],r=R()*(a+b+c),f=r<a?0:r<a+b?1:2,v=[sgn(),sgn(),sgn()];v[f]=R()*2-1;return[x+v[0]*a+g()*.005,y+v[1]*b+g()*.005,z+v[2]*c+g()*.005,.95]}
-function shapes(){
-  const wide=asp>=1.05,hw=wide?asp*.44:asp*.86,cx=wide?asp*.47:0,cy=wide?-.03:.4,hh=wide?.66:.4;
-  K=Math.min(hw,hh)*(wide?1:1.08);C=[cx,cy];
-  const mk=f=>{const a=new Float32Array(N*4);for(let i=0;i<N;i++)a.set(f(i),i*4);return a},k=K,out=[];
-  const at=p=>[cx+p[0]*k,cy+p[1]*k,p[2]*k,p[3]];
-  const nm=text(wide?NAME.wide:NAME.tall,0,wide?.15:.2,asp*.92,wide?.6:.54,wide?1.35:1.8);
-  out.push(mk(()=>{const p=nm();p[2]=0;return p}));
-  out.push(mk(text(['</>'],cx,wide?cy:.58,Math.min(hw,hh*1.35)*(wide?1:.55),hh*(wide?.75:.5),1.3)));
-  // QR
-  const n=25,q=[],fin=(x,y)=>{const m=Math.max(Math.abs(x-3),Math.abs(y-3));return m<=1||m===3};let sd=7;
-  for(let y=0;y<n;y++)for(let x=0;x<n;x++){sd=(sd*16807)%2147483647;let on;
-    if(x<8&&y<8)on=x<7&&y<7&&fin(x,y);else if(x>16&&y<8)on=x>17&&y<7&&fin(x-18,y);else if(x<8&&y>16)on=x<7&&y>17&&fin(x,y-18);
-    else if(Math.abs(x-18)<3&&Math.abs(y-18)<3)on=Math.max(Math.abs(x-18),Math.abs(y-18))!==1;else on=sd%100<48;
-    if(on)q.push([x,y])}
-  out.push(mk(()=>{const m=pick(q),u=1.9/n;return at([(m[0]-12+(R()-.5)*.86)*u,(12-m[1]+(R()-.5)*.86)*u,g()*.03,.72])}));
-  // kort: x genişlik, z uzunluk
-  const Y=z=>-.12-z*.52,cl=[];const ln=(a,b,c,d)=>cl.push([[a,Y(b),b],[c,Y(d),d],Math.hypot(c-a,d-b)]);
-  ln(-.86,-1,.86,-1);ln(-.86,1,.86,1);for(const x of[-.86,-.64,.64,.86])ln(x,-1,x,1);ln(-.64,-.5,.64,-.5);ln(-.64,.5,.64,.5);ln(0,-.5,0,.5);
-  const tl=cl.reduce((s,l)=>s+l[2],0);
-  out.push(mk(i=>{const m=i%20;
-    if(m<2){const a=R()*2*PI,b=Math.acos(2*R()-1),r=.075;return at([Math.sin(b)*Math.cos(a)*r,Math.cos(b)*r-.1,Math.sin(b)*Math.sin(a)*r,2.5])}
-    if(m<7){const v=R()<.5,h=.24;let x=(R()*2-1)*.96,y=R()*h;if(m===2)y=h;else v?x=Math.round(x/.06)*.06:y=Math.round(y/.04)*.04;return at([x,Y(0)+y,0,m===2?1:.4])}
-    if(m<9){const z=R()*2-1;return at([(R()*2-1)*.86,Y(z),z,.16])}
-    let r=R()*tl,l=cl[0];for(l of cl)if((r-=l[2])<0)break;return at([...seg(l[0],l[1],.012),.95])}));
-  // robot
-  const wh=[[-.42,-.4],[.42,-.4],[-.42,.4],[.42,.4]];
-  out.push(mk(i=>{const m=i%30;
-    if(m<9)return at(box(0,-.06,0,.68,.17,.32,.4));
-    if(m<18){const w=wh[i%4],a=R()*2*PI,t=R();let r=t<.62?.24+g()*.02:t<.8?.09:R()*.24,b=t<.8?a:(R()*6|0)*PI/3;return at([w[0]+Math.cos(b)*r,-.3+Math.sin(b)*r,w[1]+(R()-.5)*.13,t<.62?.95:.55])}
-    if(m<21)return at(box(-.12,.19,0,.4,.08,.24,.3));
-    if(m<22)return at([.42+g()*.012,.1+R()*.42,g()*.012,.9]);
-    if(m<25)return at(box(.46,.6,0,.1,.08,.15,.35));
-    if(m<27){const a=R()*2*PI,s=sgn();return at([.7,-.04+Math.sin(a)*.075,s*.14+Math.cos(a)*.075,1])}
-    const r=[.95,1.12,1.29][m-27],a=(R()-.5)*1.1;return at([Math.cos(a)*r-.05,-.04+g()*.02,Math.sin(a)*r,2.4])}));
-  // EKG
-  const beats=wide?2:1.6,L=[];let len=0,py=ecg(0);const amp=hh*1.05;
-  for(let i=1;i<=1500;i++){const u=i/1500,y=ecg(u*beats);len+=Math.hypot(2*hw/1500,(y-py)*amp);L.push([len,u,y]);py=y}
-  out.push(mk(i=>{
-    if(i%5===0){const st=.1,v=R()<.5;let a=(R()*2-1)*hw,b=(R()*2-1)*hh;v?a=Math.round(a/st)*st:b=Math.round(b/st)*st;return[cx+a,cy+b,-.1,.18]}
-    const t=R()*len;let lo=0,hi=L.length-1;while(lo<hi){const m=lo+hi>>1;L[m][0]<t?lo=m+1:hi=m}
-    const p=L[lo],o=L[Math.max(0,lo-1)],f=R(),u=o[1]+(p[1]-o[1])*f,v=o[2]+(p[2]-o[2])*f;return[cx+(u*2-1)*hw+g()*.012,cy-amp*.35+v*amp+g()*.014,g()*.04,1]}));
-  // mezuniyet kepi
-  const cr=[[.95,0],[0,.95],[-.95,0],[0,-.95]];
-  out.push(mk(i=>{const m=i%20;
-    if(m<7){const a=R()*2-1,b=R()*2-1;return at([(a+b)*.475,.2+g()*.01,(a-b)*.475,.38])}
-    if(m<11){const j=i%4,a=cr[j],b=cr[(j+1)%4];return at([...seg([a[0],.2,a[1]],[b[0],.2,b[1]],.012),1])}
-    if(m<16){const a=R()*2*PI,t=R();return at([Math.cos(a)*(.5+.04*t),.17-t*.42,Math.sin(a)*(.5+.04*t),t>.9?1:.55])}
-    if(m<17)return at([...seg([0,.22,0],[.62,.22,.33],.01),1]);
-    if(m<18)return at([...seg([.62,.22,.33],[.66,-.24,.35],.01),1]);
-    const t=R(),a=R()*2*PI,r=(.03+.05*t)*Math.sqrt(R());return at([.66+Math.cos(a)*r,-.24-t*.26,.35+Math.sin(a)*r,.9])}));
-  // dalga
-  out.push(mk(()=>{const z=R()*2.2-1.6;return[(R()*2-1)*asp*2,.3-z*.34,z,.4+.25*(z+1.6)]}));
-  return out;
-}
-const VS=`attribute vec4 a,b,r;uniform float t,T,asp,dpr,nabiz,parti,ka,kb,age,calm,K;uniform vec2 m,ck,C;uniform vec3 a1,a2,b1,b2;varying vec4 col;
-vec3 turn(vec3 v,float g,float x){float c=cos(g),s=sin(g);v.xz=vec2(v.x*c-v.z*s,v.x*s+v.z*c);c=cos(x);s=sin(x);v.yz=vec2(v.y*c-v.z*s,v.y*s+v.z*c);return v;}
-vec4 fx(vec4 p,float k){
- vec3 v=p.xyz-vec3(C,0.);
- if(k==1.){v=turn(v,.35*sin(T*.5)+m.x*.3,0.);}
- else if(k==2.){float y=v.y/K;p.w*=.75+.9*exp(-pow((y-1.15*sin(T*.9))*7.,2.));v=turn(v,.42*sin(T*.45)+m.x*.3,-.12);}
- else if(k==3.){if(p.w>1.5){p.w-=1.5;float q=abs(fract(T*.3)*2.-1.)*2.-1.;float h=.62*(1.-q*q)+.02;v+=K*vec3(.38*sin(T*.8),h-q*.8*.52,q*.8);}v.x+=m.x*v.z*.12;}
- else if(k==4.){if(p.w>1.5){p.w-=1.5;p.w*=.1+pow(.5+.5*sin(length(v.xz)/K*12.-T*4.),2.);}v=turn(v,.55+.55*sin(T*.35)+m.x*.4,.3);p.w*=.85+.35*v.z/K;}
- else if(k==5.){float d=fract(nabiz-(v.x/K*.4+.5));p.w*=.45+1.5*exp(-d*4.5);}
- else if(k==6.){v=turn(v,T*.3+m.x*.4,.42);p.w*=.85+.3*v.z/K;}
- else if(k==7.){v.y+=.09*sin(p.x*2.6+T)+.07*sin(p.z*4.+T*1.3+p.x);}
- if(k>0.)p.w*=.75;
- p.xyz=v+vec3(C,0.);return p;}
-vec2 prj(vec4 p,float k){vec2 c=(k==0.||k==7.)?vec2(0.):C;return c+(p.xy-c)*1.9/(1.9-min(p.z,1.4));}
-void main(){
- float q=smoothstep(r.x*.4,.6+r.x*.4,t),h=sin(q*3.14159)*calm;vec3 dir=r.yzw*2.-1.;
- vec4 A=fx(a,ka),B=fx(b,kb);vec2 s=mix(prj(A,ka),prj(B,kb),q);float z=mix(A.z,B.z,q);
- float an=h*.9;s=vec2(s.x*cos(an)-s.y*sin(an),s.x*sin(an)+s.y*cos(an))+dir.xy*h*.5+calm*.006*sin(T*vec2(1.1,1.4)+r.yz*40.);
- vec2 e=s-vec2(m.x*asp,m.y);float l=length(e);s+=e/(l+.001)*.12*exp(-l*l*24.)*calm;
- vec2 c=s-ck;float cl=length(c),wv=exp(-pow((cl-age*1.5)*6.,2.))*exp(-age*1.4);s+=c/(cl+.001)*wv*.16;
- gl_Position=vec4(s.x/asp,s.y,0.,1.);gl_PointSize=dpr*1.9/(1.9-min(z,1.2))*(1.1+r.x*1.4+wv*2.);
- col=vec4(mix(mix(a1,a2,r.y),mix(b1,b2,r.y),q),clamp(mix(A.w,B.w,q)+wv*.5,0.,1.));
- col.rgb=mix(col.rgb,.62+.38*cos(6.283*(s.x*.35+s.y*.2-T*.35+vec3(0.,.33,.67))),parti);}`;
-const FS=`precision mediump float;varying vec4 col;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(col.rgb,col.a*smoothstep(.5,.2,d));}`;
-function bind(n){const l=gl.getAttribLocation(prog,n);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,4,gl.FLOAT,false,0,0)}
-function init(){
-  prog=gl.createProgram();[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]].forEach(([k,s])=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));gl.attachShader(prog,o)});
-  gl.linkProgram(prog);gl.useProgram(prog);
-  't T asp dpr nabiz parti ka kb age calm K C m ck a1 a2 b1 b2'.split(' ').forEach(u=>U[u]=gl.getUniformLocation(prog,u));
-  gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE);
-  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(N*4).map(R),gl.STATIC_DRAW);bind('r');
-}
-const dpr=()=>Math.min(2,devicePixelRatio||1);
-function build(){
-  if(!gl)return;cv.width=innerWidth*dpr();cv.height=innerHeight*dpr();asp=innerWidth/innerHeight;gl.viewport(0,0,cv.width,cv.height);
-  const S=shapes();if(!buf.length)buf=S.map(()=>gl.createBuffer());
-  S.forEach((s,i)=>{gl.bindBuffer(gl.ARRAY_BUFFER,buf[i]);gl.bufferData(gl.ARRAY_BUFFER,s,gl.STATIC_DRAW)});pair=-1;
-}
-function target(){
-  if(list)return 7;
-  const y=scrollY;let i=0;while(i<secs.length-2&&secs[i+1].offsetTop<=y)i++;
-  const a=secs[i].offsetTop,b=secs[i+1].offsetTop;return Math.min(7,i+sm(.2,.92,(y-a)/(b-a)));
-}
-let cur=0,sx=0,sy=0,lastT=0,faz=0,bpm=72,pk=0,partiSon=0;
-function draw(T,now){
-  const to=target();cur=still||Math.abs(to-cur)>1.4?to:cur+(to-cur)*.16;
-  const i=Math.min(6,Math.floor(cur)),t=cur-i;
-  if(i!==pair){pair=i;gl.bindBuffer(gl.ARRAY_BUFFER,buf[i]);bind('a');gl.bindBuffer(gl.ARRAY_BUFFER,buf[i+1]);bind('b')}
-  const A=pal[i],B=pal[i+1],bg=A[0].map((v,k)=>v+(B[0][k]-v)*t);
-  const mix=(x,y,f)=>x.map((v,k)=>v+(y[k]-v)*f),css=(n,c)=>document.documentElement.style.setProperty(n,`rgb(${c.map(v=>Math.round(v*255))})`);
-  {const lt=mix(A[1],B[1],t),ht=mix(A[2],B[2],t);css('--bg',bg);css('--ink',mix(lt,[1,1,1],.4));css('--hot',ht);css('--soft',mix(bg,lt,.8));css('--line',mix(bg,ht,.38))}
-  sx+=((mx/innerWidth*2-1)-sx)*.1;sy+=((1-my/innerHeight*2)-sy)*.1;
-  gl.clearColor(...bg,1);gl.clear(gl.COLOR_BUFFER_BIT);
-  const dt=Math.min(.05,Math.max(0,T-lastT));lastT=T;bpm=Math.max(72,bpm-dt*9);faz=(faz+dt*.3*bpm/72)%1;pk=pk+((now<partiSon?1:0)-pk)*.08;
-  $('bpm').style.visibility=bpm>74?'visible':'hidden';$('bpm').textContent=Math.round(bpm)+' bpm';
-  const f={nabiz:faz,parti:pk,t,T,asp,dpr:dpr(),ka:i,kb:i+1,K,calm:still?0:1,age:Math.min(20,(now-click.t)/1000)};for(const k in f)gl.uniform1f(U[k],f[k]);
-  gl.uniform2f(U.C,...C);gl.uniform2f(U.m,sx,sy);gl.uniform2f(U.ck,(click.x/innerWidth*2-1)*asp,1-click.y/innerHeight*2);
-  gl.uniform3fv(U.a1,A[1]);gl.uniform3fv(U.a2,A[2]);gl.uniform3fv(U.b1,B[1]);gl.uniform3fv(U.b2,B[2]);
-  gl.drawArrays(gl.POINTS,0,N);
-}
-
-/* sayfalar ve dil */
-function route(){
-  const id=location.hash.slice(1);list=id==='tum-projeler';
-  $('home').hidden=list;$('all').hidden=!list;cv.classList.toggle('dim',list);
-  list?$('nav-all').setAttribute('aria-current','page'):$('nav-all').removeAttribute('aria-current');
-  const s=!list&&secs.find(e=>e.id===id);scrollTo(0,s?s.offsetTop:0);
-}
-addEventListener('hashchange',route);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}});
-const tr=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.textContent,e.dataset.en]);
-let en=false;
-function lang(v){en=v;tr.forEach(([e,a,b])=>e.textContent=en?b:a);document.documentElement.lang=en?'en':'tr';$('d-tr').setAttribute('aria-pressed',!en);$('d-en').setAttribute('aria-pressed',en);}
-const pick2=v=>{lang(v);try{localStorage.setItem('dil',v?'en':'tr')}catch(e){}};$('d-tr').onclick=()=>pick2(false);$('d-en').onclick=()=>pick2(true);
-let d0=null;try{d0=localStorage.getItem('dil')}catch(e){}
-lang(d0?d0==='en':!/^tr/i.test(navigator.language||'tr')); // ilk ziyarette tarayıcı dili
-
-/* easter egg'ler */
-let nt;const say=(a,b)=>{const n=$('not');n.textContent=en?b:a;n.classList.add('ac');clearTimeout(nt);nt=setTimeout(()=>n.classList.remove('ac'),2600)};
-const sahne=()=>list?-1:Math.round(cur),bos=e=>e.target.matches('section,.pane,main,canvas,body,html');
-// 1. alkışlı lamba: boş yere çift tık = iki alkış
-const isik=$('isik'),lamba=k=>{isik.classList.toggle('kapali',k);k?say('Alkış duyuldu, ışık kapandı.','Clap heard. Lights off.'):say('Alkış duyuldu, ışık açıldı.','Clap heard. Lights on.')};
-addEventListener('dblclick',e=>{if(!bos(e)||[3,5].includes(sahne())&&!isik.classList.contains('kapali'))return;getSelection().removeAllRanges();lamba(!isik.classList.contains('kapali'))});
-const fener=e=>{isik.style.setProperty('--x',e.clientX+'px');isik.style.setProperty('--y',e.clientY+'px')};addEventListener('pointermove',fener);addEventListener('pointerdown',fener);
-// 2. tenis topuna tıkla, 3. EKG'ye tıkladıkça nabız artar
-const skor=[['15 – 0','15 – 0'],['30 – 0','30 – 0'],['40 – 0','40 – 0'],['Oyun, set, maç!','Game, set, match!']];let puan=0,cay=0;
-const top3=()=>{const T=still?1:performance.now()/1000,q=Math.abs((T*.3)%1*2-1)*2-1,h=.62*(1-q*q)+.02,z=K*q*.8,f=1.9/(1.9-z);return[C[0]+(K*.38*Math.sin(T*.8)+sx*z*.12)*f,C[1]+K*(h-q*.8*.52-.1)*f]};
-addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;const s=sahne();
-  if(s===3){const b=top3(),x=(e.clientX/innerWidth*2-1)*asp,y=1-e.clientY/innerHeight*2;if(Math.hypot(x-b[0],y-b[1])<.17){say(...skor[puan]);if(puan===3)partiSon=performance.now()+3000;puan=(puan+1)%4}}
-  if(s===5){bpm=Math.min(190,bpm+13);if(bpm>175&&performance.now()>cay){cay=performance.now()+9000;say('Sakin ol, bir çay iç.','Easy. Have some tea.')}}});
-// 4. parti: yukarı yukarı aşağı aşağı sol sağ sol sağ b a, ya da menüdeki isme 5 kez dokun
-const parti=()=>{partiSon=performance.now()+9000;say('Parti modu!','Party mode!')};
-const kod='ArrowUp ArrowUp ArrowDown ArrowDown ArrowLeft ArrowRight ArrowLeft ArrowRight b a'.split(' ');let ki=0,ad=[];
-addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key;ki=k===kod[ki]?ki+1:k===kod[0]?(ki===2?2:1):0;if(ki===kod.length){ki=0;parti()}
-  if(k==='Escape'&&isik.classList.contains('kapali'))lamba(false)});
-document.querySelector('nav a').addEventListener('click',()=>{const n=performance.now();ad=ad.filter(t=>n-t<2500).concat(n);if(ad.length>=5){ad=[];parti()}});
-// 5. sekmeden çıkınca başlık değişir, 6. konsola bakana not
-const baslik=document.title;addEventListener('visibilitychange',()=>{document.title=document.hidden?(en?'Come back, the court is free':'Geri gel, kort boş'):baslik});
-console.log('%cMerhaba meraklı! / Hello, curious one!','font-size:18px;font-weight:700;color:#ff7a68');
-console.log('Boş bir yere iki kez alkışla (çift tıkla). / Clap twice (double-click) on an empty spot.');
-
-addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});
-addEventListener('pointerdown',e=>{if(!e.target.closest('a,button'))click={x:e.clientX,y:e.clientY,t:performance.now()}});
-let rt,lw=innerWidth,lh=innerHeight;addEventListener('resize',()=>{if(innerWidth===lw&&Math.abs(innerHeight-lh)<90)return;lw=innerWidth;lh=innerHeight;clearTimeout(rt);rt=setTimeout(build,120)});
-route();
-if(gl){init();build();
-document.fonts.load('800 100px Anybody').then(build).catch(()=>{});
-(function loop(now){draw(still?1:now/1000,now);requestAnimationFrame(loop)})(performance.now())}
-}
-</script>
-</body>
+    <div id="darkness"></div>
+    <div id="toast" role="status"></div>
+  </body>
 </html>
