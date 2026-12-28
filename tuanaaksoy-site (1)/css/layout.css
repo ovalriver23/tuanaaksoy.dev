@@ -1,0 +1,177 @@
+/* Navigation */
+nav {
+  position: fixed;
+  z-index: 9;
+  inset: 0 0 auto;
+  height: 60px;
+  padding: 0 max(4vw, 16px);
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.4vw, 30px);
+  background: var(--bg);
+}
+nav a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  white-space: nowrap;
+  padding: 12px 0;
+}
+nav a:first-child {
+  margin-right: auto;
+  font-weight: 600;
+}
+nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-color: var(--hot);
+  text-decoration-thickness: 2px;
+}
+nav button {
+  font:
+    600 15px 'Familjen Grotesk',
+    sans-serif;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-radius: 7px;
+  min-width: 40px;
+  height: 42px;
+  cursor: pointer;
+}
+.language-switch {
+  display: flex;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+nav button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--bg);
+}
+@media (max-width: 760px) {
+  nav .wide-only {
+    display: none;
+  }
+}
+
+/* Home sections. The aspect ratio matches WIDE_ASPECT in js/config.js. */
+#home section {
+  min-height: 155svh;
+  scroll-margin-top: 0;
+}
+#home section:last-child {
+  min-height: 100svh;
+}
+.pane {
+  position: relative;
+  z-index: 2;
+  min-height: 100svh;
+  padding: 76px max(4vw, 16px) clamp(20px, 4vh, 40px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.pane .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.entry {
+  display: grid;
+  gap: 2px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+@media (max-aspect-ratio: 21/20) {
+  .pane {
+    font-size: 16px;
+  }
+  #deneyim .pane {
+    padding-top: 38svh;
+    gap: 9px;
+  }
+  #egitim .pane {
+    padding-top: 36svh;
+  }
+}
+@media (min-aspect-ratio: 21/20) {
+  .side .pane {
+    justify-content: center;
+    width: 46%;
+    gap: 18px;
+    padding-right: 0;
+  }
+  #ana .pane {
+    flex-direction: row;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 0;
+  }
+  #ana h1 {
+    font-size: clamp(26px, 3vw, 40px);
+  }
+}
+#bpm {
+  visibility: hidden;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--hot);
+  font-variant-numeric: tabular-nums;
+}
+
+#iletisim ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px clamp(24px, 5vw, 72px);
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+#iletisim li {
+  font-size: clamp(20px, 2.4vw, 28px);
+}
+
+/* All projects page */
+#all {
+  position: relative;
+  z-index: 2;
+  padding: clamp(96px, 14vh, 140px) max(4vw, 16px) 64px;
+  max-width: 1240px;
+  margin: auto;
+  min-height: 100svh;
+}
+#all article {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 8px 40px;
+  padding: 26px 0;
+  border-top: 1px solid var(--line);
+}
+#all h1 {
+  margin-bottom: 36px;
+}
+#all h2 {
+  font-size: clamp(26px, 3vw, 36px);
+}
+#all article > div {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+#all .status {
+  color: var(--hot);
+  font-weight: 500;
+}
+@media (max-width: 640px) {
+  #all article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#all .back {
+  max-width: none;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
